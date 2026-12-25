@@ -1,7 +1,9 @@
 # BLADE: DAYWALKER — Night Hunt
 
 Single-file Three.js (r128) action game. 24 continuous Acts, partner tag-team
-combat, a walkable safehouse hub, and a Versus Arena.
+combat, a walkable safehouse hub, two bonus chapters, online co-op and a Versus Arena.
+
+Every level, model, texture, sound and song is generated in code at run time.
 
 ## Deploy (GitHub Pages / Cloudflare Pages)
 
@@ -34,7 +36,7 @@ Touch — left stick moves, drag the right side to look, on-screen buttons for t
 
 Fullscreen, graphics quality, master sound, music volume, effects volume,
 brightness, difficulty (Story / Hunter / Daywalker), camera shake, damage
-numbers, invert look, camera sensitivity, controller button layout, stick
+numbers, radar, invert look, camera sensitivity, controller button layout, stick
 layout. All settings persist with your save.
 
 ## Iterating
