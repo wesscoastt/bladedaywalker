@@ -1,4 +1,4 @@
-# BLADE: DAYWALKER — Night Hunt
+# BLADE: DAYWALKER | Night Hunt
 
 Single-file Three.js (r128) action game. 24 continuous Acts, partner tag-team
 combat, a walkable safehouse hub, two bonus chapters, online co-op and a Versus Arena.
@@ -31,6 +31,18 @@ RT Daywalker · L3 sprint · R3 Team-Up · Start pause · D-pad navigates menus.
 Southpaw stick swap available.
 
 Touch — left stick moves, drag the right side to look, on-screen buttons for the rest.
+
+## Characters
+
+Pick who you play and who rides along on the Partners screen. Three original
+hunters start unlocked: Odell Pruitt, Ines Baptiste and Dez Amadi. Upgrades,
+outfits and the bestiary use portraits rendered from the real models.
+
+## wesscoastt.win
+
+On the live site the game loads `https://wesscoastt.win/hub.js` (sign-in, cloud
+save, "playing now"). If that fails the game runs as normal. A link ending in
+`#join=CODE` drops a friend straight into an online co-op room.
 
 ## Options
 
